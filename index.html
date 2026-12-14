@@ -473,7 +473,7 @@ table.man-tbl tr.gone td { color: var(--muted); }
         <li>لو المقاس أكبر من حدود الداتا شيت هيظهر تحذير: راجع SH قبل التنفيذ.</li>
       </ul>
       <h3>للتواصل مع SH</h3>
-      <p>تليفون: 01027556722 · info@sh-industries.com · www.sh-industries.com</p>
+      <p>تليفون: 01050500989 · info@sh-industries.com · www.sh-industries.com</p>
       <p class="note" id="aboutLine"></p>
     </div>
 
@@ -1432,7 +1432,7 @@ function quoteHTML(calc) {
     ? `<div class="qh"><div style="display:flex;gap:12px;align-items:center">${company.logo ? `<img src="${company.logo}" alt="" style="max-height:56px;max-width:140px">` : ""}<div><div class="co">${esc(company.name)}</div>${company.address ? `<div>${esc(company.address)}</div>` : ""}</div></div>
        <div class="ct">${company.phone ? "Tel: " + esc(company.phone) : ""}</div></div>`
     : `<div class="qh"><div><div class="co">إس إتش للصناعات المعدنية</div><div>SH Metal Industries</div></div>
-    <div class="ct">Tel: 01027556722<br>info@sh-industries.com<br>www.sh-industries.com</div></div>`;
+    <div class="ct">Tel: 01050500989<br>info@sh-industries.com<br>www.sh-industries.com</div></div>`;
   return `${head}
     <div style="display:flex;gap:6px 24px;flex-wrap:wrap"><div><b>عرض سعر</b></div><div>العميل: <b>${esc(order.customer || "—")}</b></div>${order.phone ? `<div>تليفون: <b>${esc(order.phone)}</b></div>` : ""}<div>رقم العرض: <b>${esc(order.no || "—")}</b></div><div>التاريخ: <b>${esc(d)}</b></div></div>
     ${quoteMode() === "sum" ? openingsTable(calc) : ""}
